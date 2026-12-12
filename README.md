@@ -3,7 +3,7 @@
 A decision support system for bank loan applications: a 100-applicant dataset, a rule-based scoring model (DSS), pivot analysis and an Excel dashboard. Built to explore what drives loan approvals and how a simple scoring model compares with recorded decisions.
 
 <p align="center">
-  <img src="images/dashboard.png" alt="Loan Application Dashboard" width="80%">
+  <img src="images/dashboard.png" alt="Loan Application Dashboard" width="100%">
 </p>
 
 ## Headline numbers
